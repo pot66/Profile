@@ -1,0 +1,21 @@
+[
+  {
+    "id": "edu-ku-cpe",
+    "type": "Education",
+    "year": "ปัจจุบัน",
+    "position": "วิศวกรรมคอมพิวเตอร์ (Computer Engineering)",
+    "organization": "มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตเฉลิมพระเกียรติ จังหวัดสกลนคร",
+    "description": "กำลังศึกษาในสาขาวิศวกรรมคอมพิวเตอร์ โดยมุ่งเน้นการลงมือพัฒนาเว็บไซต์แบบ Full-Stack, ระบบ Computer Vision, การผสาน AI และพื้นฐานวิศวกรรมซอฟต์แวร์",
+    "responsibilities": [
+      "พัฒนาโปรเจกต์ด้านเว็บและ AI เชิงปฏิบัติ เช่น FitAI Trainer และ AI Hand Tracking 3D Creator",
+      "ศึกษาสถาปัตยกรรมซอฟต์แวร์ อัลกอริทึม ฐานข้อมูล และกระบวนการประมวลผล Computer Vision",
+      "ทดลองและต่อยอดระบบ Workflow Automation รวมถึงการเชื่อมต่อ LLM ทั้งแบบ Cloud และ Local"
+    ],
+    "skillsGained": [
+      "Web Development",
+      "Computer Vision",
+      "AI Integration",
+      "Software Engineering"
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "email",
+    "label": "Email",
+    "type": "email",
+    "value": "rphiphathnl@gmail.com",
+    "url": "",
+    "icon": "mail",
+    "primary": true,
+    "placeholderHint": "Add your email address in src/data/social-links.json"
+  },
+  {
+    "id": "github",
+    "label": "GitHub",
+    "type": "link",
+    "value": "",
+    "url": "https://github.com/pot66",
+    "icon": "github",
+    "primary": true,
+    "placeholderHint": "Add your GitHub profile URL in src/data/social-links.json"
+  },
+  {
+    "id": "phone",
+    "label": "Phone",
+    "type": "phone",
+    "value": "0951603231",
+    "url": "",
+    "icon": "phone",
+    "primary": false,
+    "placeholderHint": "Optional: add phone number"
+  }
+]

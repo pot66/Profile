@@ -1,0 +1,130 @@
+[
+  {
+    "category": "Frontend Development",
+    "icon": "layout",
+    "items": [
+      {
+        "name": "HTML5",
+        "icon": "devicon-html5-plain colored"
+      },
+      {
+        "name": "CSS3",
+        "icon": "devicon-css3-plain colored"
+      },
+      {
+        "name": "JavaScript",
+        "icon": "devicon-javascript-plain colored"
+      },
+      {
+        "name": "React.js",
+        "icon": "devicon-react-original colored"
+      },
+      {
+        "name": "Tailwind CSS",
+        "icon": "devicon-tailwindcss-original colored"
+      }
+    ]
+  },
+  {
+    "category": "Backend Development",
+    "icon": "server",
+    "items": [
+      {
+        "name": "Node.js",
+        "icon": "devicon-nodejs-plain colored"
+      },
+      {
+        "name": "Laravel",
+        "icon": "devicon-laravel-original colored"
+      },
+      {
+        "name": "Python",
+        "icon": "devicon-python-plain colored"
+      }
+    ]
+  },
+  {
+    "category": "Database",
+    "icon": "database",
+    "items": [
+      {
+        "name": "MySQL",
+        "icon": "devicon-mysql-original colored"
+      }
+    ]
+  },
+  {
+    "category": "AI & Machine Learning",
+    "icon": "brain",
+    "items": [
+      {
+        "name": "Computer Vision",
+        "icon": "scan-eye"
+      },
+      {
+        "name": "MediaPipe",
+        "icon": "activity"
+      },
+      {
+        "name": "AI Integration",
+        "icon": "sparkles"
+      },
+      {
+        "name": "LLM Integration",
+        "icon": "message-square-code"
+      }
+    ]
+  },
+  {
+    "category": "Automation & Tools",
+    "icon": "wrench",
+    "items": [
+      {
+        "name": "n8n",
+        "icon": "devicon-n8n-plain-wordmark colored"
+      },
+      {
+        "name": "Git",
+        "icon": "devicon-git-plain colored"
+      },
+      {
+        "name": "GitHub",
+        "icon": "devicon-github-original"
+      },
+      {
+        "name": "Docker",
+        "icon": "devicon-docker-plain colored"
+      },
+      {
+        "name": "VS Code",
+        "icon": "devicon-vscode-plain colored"
+      }
+    ]
+  },
+  {
+    "category": "AI Tools",
+    "icon": "bot",
+    "items": [
+      {
+        "name": "ChatGPT",
+        "icon": "bot"
+      },
+      {
+        "name": "Gemini",
+        "icon": "sparkles"
+      },
+      {
+        "name": "Claude",
+        "icon": "devicon-claude-plain colored"
+      },
+      {
+        "name": "Cursor",
+        "icon": "devicon-cursor-plain"
+      },
+      {
+        "name": "Ollama",
+        "icon": "devicon-ollama-original"
+      }
+    ]
+  }
+]

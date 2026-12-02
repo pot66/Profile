@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cert-n8n-automation-2026",
+    "name": "AI Workflow Automation with n8n (15 Hours)",
+    "organization": "ภาควิชาวิทยาการคอมพิวเตอร์และสารสนเทศ (CIS) คณะวิทยาศาสตร์และวิศวกรรมศาสตร์ มหาวิทยาลัยเกษตรศาสตร์",
+    "issueDate": "2026-09-15",
+    "category": "AI & Automation",
+    "description": "ผ่านการอบรมเชิงปฏิบัติการหลักสูตร AI Workflow Automation with n8n จำนวน 15 ชั่วโมง ระหว่างวันที่ 12–13 กันยายน พ.ศ. 2569 (เลขที่ CIS008/2569)",
+    "image": "/images/certificates/ai-workflow-automation-n8n.jpg",
+    "credentialUrl": ""
+  },
+  {
+    "id": "cert-iot-hcec-2026",
+    "name": "ผู้ช่วยวิทยากร การอบรมเชิงปฏิบัติการ Internet of Things (IoT) “จากวงจร สู่ผลิตภัณฑ์”",
+    "organization": "ศูนย์พัฒนาศักยภาพบุคคลเพื่อความเป็นเลิศ โรงเรียนมุกดาหาร (HCEC)",
+    "issueDate": "2026-06-17",
+    "category": "Workshops",
+    "description": "ปฏิบัติหน้าที่เป็นผู้ช่วยวิทยากรในการอบรมเชิงปฏิบัติการ กิจกรรมอบรมสมรรถนะดิจิทัล การพัฒนางาน Internet of Things (IoT) สำหรับนักเรียน หัวข้อ “จากวงจร สู่ผลิตภัณฑ์” ณ โรงเรียนมุกดาหาร จังหวัดมุกดาหาร (เลขที่ 8038/2569)",
+    "image": "/images/certificates/iot-assistant-speaker-hcec.jpg",
+    "credentialUrl": ""
+  }
+]
